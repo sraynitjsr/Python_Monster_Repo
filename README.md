@@ -1,2 +1,2 @@
-# Python_Monster_Repo
-Let Me Show How To Code in Python Like A Monster
+# Let Me Show How To Code in Python Like A Monster
+## Python - Zero To Hero
